@@ -1,0 +1,41 @@
+{
+  "name": "ontario-digital-defence-institute",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist",
+    "generate-pdfs": "node scripts/generate-pdfs.js",
+    "generate-mock-pdfs": "node scripts/generate-mock-pdfs.js",
+    "verify-deployment": "node scripts/verify-deployment.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.16.0",
+    "@stripe/react-stripe-js": "^4.0.0",
+    "@stripe/stripe-js": "^7.9.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "autoprefixer": "^10.4.16",
+    "fs-extra": "^11.1.1",
+    "gh-pages": "^6.1.1",
+    "markdown-it": "^13.0.1",
+    "postcss": "^8.4.32",
+    "puppeteer": "^22.0.0",
+    "tailwindcss": "^3.4.0",
+    "terser": "^5.44.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ]
+}
